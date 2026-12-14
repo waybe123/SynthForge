@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-label="SynthForge Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="160" rx="18" fill="url(#bgGrad)"/>
+  <!-- Anvil + Bell Curve / Copula Lattice Icon -->
+  <g transform="translate(36, 28)">
+    <rect x="0" y="0" width="104" height="104" rx="16" fill="#0b1120" stroke="#334155" stroke-width="2"/>
+    <!-- Matrix grid dots -->
+    <circle cx="24" cy="24" r="3.5" fill="#38bdf8" opacity="0.8"/>
+    <circle cx="52" cy="24" r="3.5" fill="#818cf8" opacity="0.5"/>
+    <circle cx="80" cy="24" r="3.5" fill="#f97316" opacity="0.8"/>
+    <!-- Smooth Gaussian Copula / Distribution Wave -->
+    <path d="M14 78 C 28 78, 36 28, 52 28 C 68 28, 76 78, 90 78" fill="none" stroke="url(#accentGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Forge Base Bar -->
+    <rect x="20" y="84" width="64" height="6" rx="3" fill="#94a3b8"/>
+  </g>
+  <text x="164" y="82" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="0.5">Synth<tspan fill="#38bdf8">Forge</tspan></text>
+  <text x="166" y="114" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="14.5" font-weight="500" fill="#94a3b8">Probabilistic &amp; Neural Tabular Data Synthesis • Quality • Utility • Privacy Risk</text>
+</svg>

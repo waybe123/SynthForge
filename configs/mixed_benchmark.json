@@ -1,0 +1,12 @@
+{
+  "experiment_name": "mixed_type_benchmark",
+  "dataset": "controlled_mixed_tabular",
+  "split_strategy": "stratified",
+  "target_column": "churn_risk",
+  "constraints": [
+    { "name": "base_spend>=0", "rule_type": "non_negative", "column": "base_spend", "params": {} },
+    { "name": "visits_int", "rule_type": "integer_only", "column": "visits", "params": {} },
+    { "name": "visits>=1", "rule_type": "min", "column": "visits", "params": { "min_value": 1 } },
+    { "name": "base<=total", "rule_type": "cross_column", "column": "base_spend", "params": { "operator": "<=", "right_column": "total_spend" } }
+  ]
+}

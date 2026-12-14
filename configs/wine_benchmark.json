@@ -1,0 +1,14 @@
+{
+  "experiment_name": "wine_benchmark",
+  "dataset": "sklearn.datasets.load_wine",
+  "split_strategy": "stratified",
+  "target_column": "target",
+  "ratios": [0.7, 0.15, 0.15],
+  "seeds": [42, 101, 202],
+  "models": {
+    "independent": {},
+    "copula": { "shrinkage": 0.02 },
+    "vae": { "latent_dim": 16, "hidden_dims": [64, 32], "beta": 0.25, "epochs": 45 },
+    "gan": { "latent_dim": 32, "generator_dims": [64, 64], "discriminator_dims": [64, 64], "loss_type": "wgan_gp", "critic_steps": 3, "epochs": 60 }
+  }
+}
